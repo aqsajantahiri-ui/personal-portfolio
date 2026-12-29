@@ -512,11 +512,8 @@ header{
 #p2{
   margin-right: 25px;
 }
-#ts, #os {
-  height: 120px;
-  box-sizing: border-box;
+#ts{
   display: flex;
-  align-items: center;
 }
 
 }
