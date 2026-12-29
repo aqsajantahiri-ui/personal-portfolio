@@ -512,4 +512,7 @@ header{
 #p2{
   margin-right: 25px;
 }
+#ts, #os {
+  min-height: 80px;
+}
 }
