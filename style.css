@@ -513,5 +513,6 @@ header{
 #p2{
   margin-right: 25px
 }
-
+#ts{
+  display: inline;
 }
